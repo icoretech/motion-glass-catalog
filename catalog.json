@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-24T17:42:58Z",
+  "generatedAt": "2026-12-02T02:24:22Z",
   "sourceURL": "https://motion.glass/catalog.json",
   "providers": [
     {
@@ -264,16 +264,16 @@
           "contextWindow": 828400,
           "maxOutputTokens": 128000,
           "pricing": {
-            "inputPerMTok": 4.0,
-            "outputPerMTok": 20.0,
-            "cacheReadPerMTok": 0.4,
-            "cacheWritePerMTok": 5.0,
+            "inputPerMTok": 5.0,
+            "outputPerMTok": 30.0,
+            "cacheReadPerMTok": 0.5,
+            "cacheWritePerMTok": 6.25,
             "longContext": {
               "inputTokensAbove": 272000,
-              "inputPerMTok": 8.0,
-              "outputPerMTok": 30.0,
-              "cacheReadPerMTok": 0.8,
-              "cacheWritePerMTok": 10.0
+              "inputPerMTok": 10.0,
+              "outputPerMTok": 45.0,
+              "cacheReadPerMTok": 1.0,
+              "cacheWritePerMTok": 12.5
             }
           },
           "lifecycle": "active",
