@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T02:24:22Z",
+  "generatedAt": "2026-12-11T23:27:42Z",
   "sourceURL": "https://motion.glass/catalog.json",
   "providers": [
     {
@@ -708,9 +708,131 @@
           "isRecommended": false,
           "details": "Added automatically from the provider model list.",
           "releasedAt": "2026-11-02T17:54:36Z"
+        },
+        {
+          "provider": "openai",
+          "id": "gpt-6-luna-healthcare",
+          "displayName": "GPT-6 Luna Healthcare",
+          "contextWindow": 128000,
+          "maxOutputTokens": 32000,
+          "pricing": {
+            "inputPerMTok": 0.1,
+            "outputPerMTok": 0.5,
+            "cacheReadPerMTok": 0.01,
+            "cacheWritePerMTok": 0.125,
+            "longContext": {
+              "inputTokensAbove": 272000,
+              "inputPerMTok": 0.2,
+              "outputPerMTok": 0.75,
+              "cacheReadPerMTok": 0.02,
+              "cacheWritePerMTok": 0.25
+            }
+          },
+          "lifecycle": "active",
+          "supportsStructuredJSON": false,
+          "supportsVision": false,
+          "supportsStreaming": true,
+          "isRecommended": false,
+          "details": "Added automatically from the provider model list.",
+          "releasedAt": "2026-11-19T20:17:51Z"
+        },
+        {
+          "provider": "openai",
+          "id": "gpt-6.1-terra-healthcare",
+          "displayName": "GPT-6.1 Terra Healthcare",
+          "contextWindow": 128000,
+          "maxOutputTokens": 32000,
+          "pricing": {
+            "inputPerMTok": 1.0,
+            "outputPerMTok": 5.0,
+            "cacheReadPerMTok": 0.05,
+            "cacheWritePerMTok": 1.25,
+            "longContext": {
+              "inputTokensAbove": 272000,
+              "inputPerMTok": 2.0,
+              "outputPerMTok": 7.5,
+              "cacheReadPerMTok": 0.1,
+              "cacheWritePerMTok": 2.5
+            }
+          },
+          "lifecycle": "active",
+          "supportsStructuredJSON": false,
+          "supportsVision": false,
+          "supportsStreaming": true,
+          "isRecommended": false,
+          "details": "Added automatically from the provider model list.",
+          "releasedAt": "2026-11-19T20:17:46Z"
+        },
+        {
+          "provider": "openai",
+          "id": "gpt-6.3-astra",
+          "displayName": "GPT-6.3 Astra",
+          "contextWindow": 128000,
+          "maxOutputTokens": 32000,
+          "pricing": {
+            "inputPerMTok": 8.0,
+            "outputPerMTok": 40.0,
+            "cacheReadPerMTok": 0.4,
+            "cacheWritePerMTok": 10.0,
+            "longContext": {
+              "inputTokensAbove": 272000,
+              "inputPerMTok": 16.0,
+              "outputPerMTok": 60.0,
+              "cacheReadPerMTok": 0.8,
+              "cacheWritePerMTok": 20.0
+            }
+          },
+          "lifecycle": "active",
+          "supportsStructuredJSON": false,
+          "supportsVision": false,
+          "supportsStreaming": true,
+          "isRecommended": false,
+          "details": "Added automatically from the provider model list.",
+          "releasedAt": "2026-12-06T22:26:15Z"
+        },
+        {
+          "provider": "openai",
+          "id": "gpt-6.3-astra-healthcare",
+          "displayName": "GPT-6.3 Astra Healthcare",
+          "contextWindow": 128000,
+          "maxOutputTokens": 32000,
+          "pricing": {
+            "inputPerMTok": 8.0,
+            "outputPerMTok": 40.0,
+            "cacheReadPerMTok": 0.4,
+            "cacheWritePerMTok": 10.0,
+            "longContext": {
+              "inputTokensAbove": 272000,
+              "inputPerMTok": 16.0,
+              "outputPerMTok": 60.0,
+              "cacheReadPerMTok": 0.8,
+              "cacheWritePerMTok": 20.0
+            }
+          },
+          "lifecycle": "active",
+          "supportsStructuredJSON": false,
+          "supportsVision": false,
+          "supportsStreaming": true,
+          "isRecommended": false,
+          "details": "Added automatically from the provider model list.",
+          "releasedAt": "2026-12-05T03:12:22Z"
         }
       ]
     }
   ],
-  "deprecations": []
+  "deprecations": [],
+  "_automation": {
+    "schemaVersion": 1,
+    "models": {
+      "openai:gpt-5": {
+        "missingRuns": 1
+      },
+      "openai:gpt-5-mini": {
+        "missingRuns": 1
+      },
+      "openai:gpt-5-nano": {
+        "missingRuns": 1
+      }
+    }
+  }
 }
