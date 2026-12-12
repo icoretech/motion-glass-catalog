@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T23:27:42Z",
+  "generatedAt": "2026-12-12T22:08:25Z",
   "sourceURL": "https://motion.glass/catalog.json",
   "providers": [
     {
@@ -370,7 +370,7 @@
             "cacheReadPerMTok": 0.025,
             "cacheWritePerMTok": 0.31
           },
-          "lifecycle": "active",
+          "lifecycle": "retired",
           "supportsStructuredJSON": true,
           "supportsVision": true,
           "supportsStreaming": true,
@@ -390,7 +390,7 @@
             "cacheReadPerMTok": 0.005,
             "cacheWritePerMTok": 0.06
           },
-          "lifecycle": "active",
+          "lifecycle": "retired",
           "supportsStructuredJSON": true,
           "supportsVision": true,
           "supportsStreaming": true,
@@ -409,7 +409,7 @@
             "outputPerMTok": 10.0,
             "cacheReadPerMTok": 0.125
           },
-          "lifecycle": "active",
+          "lifecycle": "retired",
           "supportsStructuredJSON": false,
           "supportsVision": false,
           "supportsStreaming": true,
@@ -820,19 +820,27 @@
       ]
     }
   ],
-  "deprecations": [],
-  "_automation": {
-    "schemaVersion": 1,
-    "models": {
-      "openai:gpt-5": {
-        "missingRuns": 1
-      },
-      "openai:gpt-5-mini": {
-        "missingRuns": 1
-      },
-      "openai:gpt-5-nano": {
-        "missingRuns": 1
-      }
+  "deprecations": [
+    {
+      "provider": "openai",
+      "modelID": "gpt-5",
+      "replacedBy": null,
+      "message": "Automation: not returned by the openai model list for 2 consecutive refreshes; retired automatically.",
+      "retiresAt": "2026-12-12T22:08:25Z"
+    },
+    {
+      "provider": "openai",
+      "modelID": "gpt-5-mini",
+      "replacedBy": null,
+      "message": "Automation: not returned by the openai model list for 2 consecutive refreshes; retired automatically.",
+      "retiresAt": "2026-12-12T22:08:25Z"
+    },
+    {
+      "provider": "openai",
+      "modelID": "gpt-5-nano",
+      "replacedBy": null,
+      "message": "Automation: not returned by the openai model list for 2 consecutive refreshes; retired automatically.",
+      "retiresAt": "2026-12-12T22:08:25Z"
     }
-  }
+  ]
 }
